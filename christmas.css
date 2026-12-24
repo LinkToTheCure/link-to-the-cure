@@ -1,6 +1,6 @@
 /* Christmas Logo Override */
 
-.hero-logo {
+img[src="lttc_logonew.png"] {
     content: url("lttc_christmas.png");
 }
 /* NG+ Christmas Logo */
