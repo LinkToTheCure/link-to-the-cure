@@ -46,41 +46,58 @@ body::after {
     overflow: visible;
 }
 
+/* Natural snow accumulation */
+
 .event-card::before {
     content: "";
     position: absolute;
-    top: -9px;
+    top: -10px;
     left: -4px;
     right: -4px;
-    height: 17px;
+    height: 20px;
 
     background: linear-gradient(
         to bottom,
-        #ffffff 20%,
-        #edf5ff 65%,
+        #ffffff 30%,
+        #edf5ff 70%,
         #c5d8e8 100%
     );
 
-    border-radius: 45% 35% 30% 40% / 60% 55% 45% 40%;
+    border-radius: 15px 20px 8px 12px;
 
-    box-shadow: 
-        0 3px 5px rgba(0, 0, 0, 0.2);
+    clip-path: polygon(
+        0% 35%, 3% 15%, 9% 5%,
+        16% 15%, 23% 0%, 31% 10%,
+        40% 0%, 48% 15%, 57% 5%,
+        65% 15%, 74% 0%, 83% 10%,
+        92% 5%, 97% 20%, 100% 40%,
+        100% 75%, 95% 85%, 89% 70%,
+        80% 85%, 72% 75%, 63% 95%,
+        54% 80%, 45% 90%, 36% 75%,
+        27% 85%, 19% 75%, 12% 100%,
+        7% 80%, 0% 70%
+    );
 
     pointer-events: none;
     z-index: 2;
 }
-
-/* Small snow overhangs */
 
 .event-card::after {
     content: "";
     position: absolute;
     top: 0;
     left: 12%;
-    width: 22px;
-    height: 13px;
+    width: 24px;
+    height: 16px;
+
     background: #edf5ff;
-    border-radius: 0 0 60% 60%;
+    border-radius: 0 0 45% 60%;
+
+    box-shadow:
+        85px -5px 0 -3px #edf5ff,
+        170px -3px 0 -4px #edf5ff,
+        230px -6px 0 -4px #edf5ff;
+
     pointer-events: none;
     z-index: 2;
 }
