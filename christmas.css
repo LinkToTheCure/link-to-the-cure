@@ -3,6 +3,11 @@
 .hero-logo {
     content: url("lttc_christmas.png");
 }
+/* NG+ Christmas Logo */
+
+img[src="lttcng+.png"] {
+    content: url("lttcng_christmas.png");
+}
 /* Christmas Snowfall */
 
 body::after {
