@@ -39,3 +39,48 @@ body::after {
         animation: none;
     }
 }
+/* Snow accumulation on event cards */
+
+.event-card {
+    position: relative;
+    overflow: visible;
+}
+
+.event-card::before {
+    content: "";
+    position: absolute;
+    top: -9px;
+    left: -4px;
+    right: -4px;
+    height: 17px;
+
+    background: linear-gradient(
+        to bottom,
+        #ffffff 20%,
+        #edf5ff 65%,
+        #c5d8e8 100%
+    );
+
+    border-radius: 45% 35% 30% 40% / 60% 55% 45% 40%;
+
+    box-shadow: 
+        0 3px 5px rgba(0, 0, 0, 0.2);
+
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* Small snow overhangs */
+
+.event-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12%;
+    width: 22px;
+    height: 13px;
+    background: #edf5ff;
+    border-radius: 0 0 60% 60%;
+    pointer-events: none;
+    z-index: 2;
+}
