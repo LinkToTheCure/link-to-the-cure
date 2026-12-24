@@ -109,3 +109,26 @@ body::after {
     pointer-events: none;
     z-index: 2;
 }
+/* Christmas Navigation Lights */
+.navbar {
+    position: relative;
+}
+
+.navbar::after {
+    content: "";
+    position: absolute;
+    bottom: -12px;
+    left: 0;
+    width: 100%;
+    height: 16px;
+    background-image:
+        radial-gradient(ellipse 4px 6px at 10px 7px, #ff4545 65%, transparent),
+        radial-gradient(ellipse 4px 6px at 30px 7px, #45ff70 65%, transparent),
+        radial-gradient(ellipse 4px 6px at 50px 7px, #459fff 65%, transparent),
+        radial-gradient(ellipse 4px 6px at 70px 7px, #ffdf45 65%, transparent);
+    background-size: 80px 16px;
+    background-repeat: repeat-x;
+    filter: drop-shadow(0 0 4px #ffffff80);
+    pointer-events: none;
+    z-index: 10;
+}
