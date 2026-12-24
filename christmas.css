@@ -132,3 +132,15 @@ body::after {
     pointer-events: none;
     z-index: 10;
 }
+/* Christmas Holiday Greeting */
+.hero::after {
+    content: "Happy Holidays from all of us at Link to the Cure!";
+    display: block;
+    margin: 24px auto 0;
+    padding: 0 15px;
+    color: #f4cf83;
+    font-size: clamp(18px, 2.5vw, 26px);
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 0 12px rgba(244, 207, 131, 0.3);
+}
