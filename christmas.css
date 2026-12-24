@@ -46,14 +46,16 @@ body::after {
 }
 /* Snow accumulation on event cards */
 
-.event-card {
+.event-card,
+.box {
     position: relative;
     overflow: visible;
 }
 
 /* Natural snow accumulation */
 
-.event-card::before {
+.event-card::before,
+.box::before {
     content: "";
     position: absolute;
     top: -10px;
@@ -87,7 +89,8 @@ body::after {
     z-index: 2;
 }
 
-.event-card::after {
+.event-card::after,
+.box::after {
     content: "";
     position: absolute;
     top: 0;
