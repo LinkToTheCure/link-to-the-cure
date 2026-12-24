@@ -1,0 +1,5 @@
+/* Christmas Logo Override */
+
+.hero-logo {
+    content: url("lttc_christmas.png");
+}
